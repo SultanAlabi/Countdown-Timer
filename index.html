@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Countdown Timer</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <h1>Countdown Timer</h1>
+
+    <div class="inputs" aria-label="Set time">
+      <label>
+        <span class="sr">Hours</span>
+        <input id="hours" type="number" min="0" inputmode="numeric" placeholder="HH">
+      </label>
+      <span class="sep">:</span>
+      <label>
+        <span class="sr">Minutes</span>
+        <input id="minutes" type="number" min="0" max="59" inputmode="numeric" placeholder="MM">
+      </label>
+      <span class="sep">:</span>
+      <label>
+        <span class="sr">Seconds</span>
+        <input id="seconds" type="number" min="0" max="59" inputmode="numeric" placeholder="SS">
+      </label>
+    </div>
+
+    <div class="controls">
+      <button id="start">Start</button>
+      <button id="pause" disabled>Pause</button>
+      <button id="reset" disabled>Reset</button>
+    </div>
+
+    <div class="display" id="display" aria-live="polite">00:00:00</div>
+
+    <div class="progress" aria-hidden="true">
+      <div id="progressBar" class="progressBar"></div>
+    </div>
+
+    <div class="presets">
+      <button data-seconds="60">1m</button>
+      <button data-seconds="300">5m</button>
+      <button data-seconds="600">10m</button>
+      <button data-seconds="900">15m</button>
+    </div>
+
+    <div class="note">Open this folder in a browser or run a local server and visit <code>http://localhost:5500</code>.</div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
